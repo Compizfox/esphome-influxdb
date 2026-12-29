@@ -8,7 +8,7 @@ DEPENDENCIES = ['network']
 AUTO_LOAD = ['http_request']
 
 influxdb_ns = cg.esphome_ns.namespace('influxdb')
-InfluxDBWriter = influxdb_ns.class_('InfluxDBWriter', cg.Component, cg.Controller)
+InfluxDBWriter = influxdb_ns.class_('InfluxDBWriter', cg.Component)
 
 CONF_SERVER = 'server'
 CONF_DATABASE = 'database'
